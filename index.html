@@ -27,15 +27,11 @@ section {
   flex-direction:column;
   padding:55px 20px;
   position:relative;
-  border-bottom:1px solid #9d713b;
+  border-bottom:0;
 }
 
 section::before {
-  content:"";
-  position:absolute;
-  inset:13px;
-  border:1px solid #c9a45b;
-  pointer-events:none;
+  content:none;
 }
 
 .hero {
@@ -237,8 +233,8 @@ body{background:var(--wine);color:var(--cream)}
 .hero{background:linear-gradient(#25070da8,#25070dcc),url('https://miro.medium.com/v2/resize%3Afit%3A736/1%2Aio_acplQyUFL7718XVRzgw.jpeg') center/cover no-repeat,radial-gradient(ellipse at 50% 35%,#873b2c 0%,#571b25 42%,#260910 100%)}
 #couple{background:linear-gradient(#25070d72,#25070dd8),url('https://raw.githubusercontent.com/muralistimulator/Engagement-Invitation-New/main/assets/ram-sita-sunset.jpg') center/115% auto no-repeat,linear-gradient(135deg,#3b1017,#16060a);background-color:#25070d}
 #couple .fade{background:transparent!important;padding:28px 20px;border:0!important;outline:0!important;box-shadow:none!important;max-width:760px;width:100%;}
-section:before{border-color:var(--gold);outline:1px solid #d9b56c44;outline-offset:5px}
-section:nth-of-type(2)::before,section:nth-of-type(3)::before,section:nth-of-type(4)::before{border:0!important;outline:0!important;}
+section:before{content:none!important;border:0!important;outline:0!important}
+section:nth-of-type(2)::before,section:nth-of-type(3)::before,section:nth-of-type(4)::before{content:none!important;border:0!important;outline:0!important;}
 section:nth-of-type(3){
   background:
     linear-gradient(#25070db8,#25070de0),
