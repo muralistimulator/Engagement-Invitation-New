@@ -3,252 +3,151 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Muralidharan & Santhalakshmi | Engagement</title>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+<title>Muralidharan & Santhalakshmi — Wedding Invitation</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Great+Vibes&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{
-  --wine:#24101b;--wine2:#3b1728;--plum:#2a1730;--gold:#d9b56c;--gold2:#f6e5b8;
-  --cream:#fff7e8;--muted:#d8c49c;--red:#7d2e39;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{
-  background:#120a11;color:var(--cream);font-family:'Playfair Display',serif;
-  overflow-x:hidden;
-}
-.invite{width:100%;max-width:520px;margin:auto;background:var(--wine);box-shadow:0 0 60px #000;position:relative}
-.slide{
-  min-height:100svh;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;
-  padding:42px 25px;scroll-snap-align:start;
-  background:
-    radial-gradient(circle at 50% 20%,#5b2a3a66,transparent 38%),
-    linear-gradient(160deg,#1b0d18,#351527 55%,#180a12);
-}
-.slides{scroll-snap-type:y mandatory}
-.slide:before{
-  content:"";position:absolute;inset:14px;border:1px solid #d9b56c88;pointer-events:none;
-}
-.slide:after{
-  content:"";position:absolute;inset:21px;border:1px solid #d9b56c22;pointer-events:none;
-}
-.content{position:relative;z-index:2;width:100%;max-width:440px;text-align:center}
-.toran{color:var(--gold);font-size:18px;letter-spacing:7px;margin-bottom:18px}
-.kicker{font-family:'Cinzel',serif;font-size:10px;letter-spacing:4px;color:var(--gold2);text-transform:uppercase}
-.script{font-family:'Great Vibes',cursive;color:var(--gold2);font-size:clamp(42px,12vw,66px);line-height:1.05}
-.title{font-family:'Cinzel',serif;color:var(--gold2);font-size:20px;letter-spacing:2px;margin:14px 0}
-.small{font-size:12px;line-height:1.8;color:#eadbbd}
-.ornament{color:var(--gold);font-size:23px;margin:18px 0}
-.diya{font-size:25px;filter:drop-shadow(0 0 10px #e6ae4a);margin:15px}
-.arch{
-  width:min(330px,80vw);height:190px;margin:0 auto 18px;position:relative;
-  border:2px solid var(--gold);border-bottom:0;border-radius:180px 180px 0 0;
-  box-shadow:0 0 25px #d9b56c22,inset 0 0 30px #d9b56c10;
-}
-.arch:before,.arch:after{content:"";position:absolute;bottom:0;width:25px;height:75px;border:1px solid var(--gold);border-bottom:0}
-.arch:before{left:12px}.arch:after{right:12px}
-.arch .lamp{position:absolute;left:50%;bottom:25px;transform:translateX(-50%);font-size:34px}
-.glow{position:absolute;width:240px;height:240px;border-radius:50%;background:#e9b65a1c;filter:blur(18px);left:50%;top:50%;transform:translate(-50%,-50%);pointer-events:none}
-.names{font-family:'Great Vibes',cursive;font-size:52px;color:#fff0cb;line-height:1.1}
-.amp{font-family:'Cinzel',serif;font-size:22px;color:var(--gold);margin:8px}
-.card{
-  border:1px solid #d9b56c99;background:linear-gradient(145deg,#4a1d2bdd,#21101beF);
-  padding:30px 22px;box-shadow:0 15px 50px #0007;position:relative;
-}
-.card:before{content:"";position:absolute;inset:8px;border:1px solid #d9b56c33;pointer-events:none}
-.date{font-family:'Cinzel',serif;color:var(--gold2);font-size:26px;letter-spacing:3px}
-.time{display:flex;justify-content:center;gap:8px;margin:18px 0;flex-wrap:wrap}
-.time b{display:block;font-family:'Cinzel',serif;font-size:26px;color:var(--gold2)}
-.time span{font-size:8px;letter-spacing:2px;color:var(--muted)}
-.time div{min-width:67px;border:1px solid #d9b56c66;padding:10px 7px}
-.btn{
-  display:inline-block;margin-top:22px;padding:12px 25px;border:1px solid var(--gold);
-  background:#8a4a38;color:#fff7e8;text-decoration:none;font-family:'Cinzel',serif;font-size:11px;letter-spacing:1px
-}
-.ram{
-  min-height:100svh;
-  background:linear-gradient(#170b1288,#170b1288),url('./assets/ram-sita.jpg') center/cover;
-}
-.ram .content{background:#1d0d1590;padding:28px 20px;border:1px solid #d9b56c66;backdrop-filter:blur(2px)}
-.family-list{font-size:12px;line-height:2;color:#eadbbd;margin:12px 0}
-.family-list b{color:var(--gold2);font-family:'Cinzel',serif;font-size:10px;letter-spacing:1px}
-.photo{
-  width:190px;height:230px;margin:20px auto;border:1px solid var(--gold);padding:7px;
-  background:#180b13;overflow:hidden
-}
-.photo img{width:100%;height:100%;object-fit:cover}
-#scratch{
-  position:relative;width:270px;height:105px;margin:22px auto;border:1px solid var(--gold);background:#7b3140;overflow:hidden
-}
-#scratch .reveal{height:100%;display:flex;align-items:center;justify-content:center;flex-direction:column;background:linear-gradient(145deg,#321425,#5d2434)}
-#scratch canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none}
-#scratch small{font-family:'Cinzel',serif;letter-spacing:2px;color:var(--gold);font-size:8px}
-.swipe{position:absolute;bottom:24px;z-index:3;font-size:9px;letter-spacing:2px;color:#d8c49c88}
-.dotbar{position:fixed;right:10px;top:50%;transform:translateY(-50%);z-index:20;display:flex;flex-direction:column;gap:6px}
-.dotbar span{width:5px;height:5px;border-radius:50%;background:#d9b56c55}
-.dotbar span:first-child{background:var(--gold)}
-.petals{position:fixed;top:-20px;z-index:30;pointer-events:none;animation:fall linear infinite}
-@keyframes fall{to{transform:translateY(110vh) rotate(600deg)}}
-@keyframes fade{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
-.content>*{animation:fade .9s ease both}
-@media(min-width:700px){.invite{max-width:520px}.slide{min-height:100vh}}
+:root{--bg:#24173b;--bg2:#30204e;--panel:#3b285c;--gold:#e8c57a;--gold2:#f7e8bd;--text:#f8f0dd;--muted:#d8cda9}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#120c1d;color:var(--text);font-family:'Cormorant Garamond',serif}
+.invite{width:min(100%,430px);margin:auto;background:var(--bg);box-shadow:0 0 70px #000;overflow:hidden}
+.page{min-height:100svh;position:relative;display:flex;align-items:center;justify-content:center;padding:42px 28px;background:
+radial-gradient(circle at 50% 8%,#75538c40,transparent 28%),linear-gradient(180deg,#211432,#2c1b47 55%,#20122f)}
+.page:before{content:"";position:absolute;inset:13px;border:1px solid #e8c57a88;pointer-events:none}.page:after{content:"";position:absolute;inset:20px;border:1px solid #e8c57a2e;pointer-events:none}
+.content{position:relative;z-index:2;width:100%;text-align:center}.tiny{font-family:'Playfair Display',serif;font-size:9px;letter-spacing:3px;text-transform:uppercase;color:var(--gold2)}.script{font-family:'Great Vibes',cursive;color:#fff5d8;font-size:55px;line-height:1}.serif{font-family:'Cormorant Garamond',serif}.gold{color:var(--gold)}.orn{color:var(--gold);letter-spacing:6px;margin:17px 0;font-size:18px}.body{font-size:14px;line-height:1.45;color:#efe4c8}.hair{height:1px;background:#e8c57a77;width:78%;margin:15px auto}
+.arch{width:280px;height:385px;margin:auto;position:relative;border:3px solid var(--gold);border-bottom:0;border-radius:145px 145px 0 0;box-shadow:0 0 0 6px #e8c57a16,0 0 30px #0008,inset 0 0 25px #e8c57a16}
+.arch:before{content:"";position:absolute;inset:12px 12px 0;border:1px solid #e8c57a88;border-bottom:0;border-radius:130px 130px 0 0}
+.arch .top{position:absolute;left:7%;right:7%;top:30px;height:54px;border-top:2px solid var(--gold);border-bottom:1px solid #e8c57a66}
+.arch .top:before{content:"❀ ❖ ❀ ❖ ❀";position:absolute;left:0;right:0;top:15px;color:var(--gold);font-size:16px;letter-spacing:4px}
+.arch .inner{position:absolute;left:33px;right:33px;top:95px;bottom:0;background:linear-gradient(180deg,#171022,#24152f);border:1px solid #e8c57a66;border-bottom:0;border-radius:105px 105px 0 0}
+.diya{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);font-size:38px;filter:drop-shadow(0 0 14px #ffbb4d)}.flame{position:absolute;bottom:54px;left:50%;width:9px;height:22px;transform:translateX(-50%);border-radius:50% 50% 45% 45%;background:#ffd36b;box-shadow:0 0 18px #ffc24d}
+.mini{font-size:11px;letter-spacing:1px;color:var(--muted)}.arrow{margin-top:20px;color:var(--gold);font-size:20px}
+.card{background:#3a2759cc;border:1px solid #e8c57a99;padding:25px 19px;box-shadow:0 14px 40px #0006;position:relative}.card:before{content:"";position:absolute;inset:8px;border:1px solid #e8c57a24}
+.date-title{font-family:'Great Vibes',cursive;font-size:48px;color:#fff4d2}.scratch-note{font-size:13px;color:#fff1cb;margin:12px 0}
+#scratch{height:92px;position:relative;display:flex;gap:8px;justify-content:center;margin:18px auto 10px}.box{width:75px;height:72px;border:1px solid #e8c57a99;border-radius:6px;background:#7d6b99;display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:26px;color:#fff}
+.box small{display:block;font-size:8px;letter-spacing:2px;margin-top:54px;position:absolute}.scratchLayer{position:absolute;inset:0;display:flex;gap:8px;justify-content:center;pointer-events:none}.scratchLayer .cover{width:75px;height:72px;border-radius:6px;background:linear-gradient(145deg,#715d8f,#4b3768);border:1px solid #e8c57a66}
+#scratchCanvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none}
+.details{margin-top:14px;font-size:13px;line-height:1.5}.link{color:var(--gold2);text-decoration:underline;text-underline-offset:4px}
+.photoRow{display:grid;grid-template-columns:1fr 1fr 1fr;gap:7px;margin:18px 0}.photo{height:205px;border:1px solid #e8c57a77;background:#241632;overflow:hidden}.photo img{width:100%;height:100%;object-fit:cover}.photo:nth-child(1){transform:translateY(10px)}.photo:nth-child(3){transform:translateY(10px)}
+.story{font-size:12px;line-height:1.48;color:#efe5cf;text-align:center}.quote{font-family:'Great Vibes',cursive;color:var(--gold2);font-size:31px;margin:14px 0}
+.heroRam{margin:18px auto;width:245px;height:300px;border:1px solid var(--gold);padding:6px;background:#180d26}.heroRam img{width:100%;height:100%;object-fit:cover}
+.venueImg{height:190px;margin:18px 0;background:linear-gradient(#2a174755,#2a174755),url('./assets/ram-sita.jpg') center/cover;border:1px solid #e8c57a88;position:relative}.venueImg:after{content:"RK MAHAL";position:absolute;inset:0;display:grid;place-items:center;font-family:'Great Vibes',cursive;font-size:45px;color:#fff2c8;text-shadow:0 2px 15px #000}
+.event{display:grid;grid-template-columns:42px 1fr;gap:13px;text-align:left;margin:12px 0}.event .icon{color:var(--gold);font-size:22px;text-align:center}.event b{font-size:15px;color:var(--gold2)}.event p{margin:2px 0;font-size:12px;color:#e5d9bd}
+.swatches{display:flex;gap:12px;justify-content:center;margin:15px}.swatch{width:28px;height:28px;border-radius:50%;border:1px solid #f7e8bd88}.s1{background:#d7b58b}.s2{background:#e9d7a7}.s3{background:#7e6a9b}.s4{background:#5b416d}
+.btn{display:inline-block;margin-top:16px;padding:11px 23px;border:1px solid var(--gold);border-radius:24px;background:#c99a58;color:#24152f;text-decoration:none;font-family:'Playfair Display',serif;font-size:10px;letter-spacing:1px}
+.whatsapp{background:#c99a58;color:#281632;border-radius:22px;padding:12px 22px;display:inline-block;text-decoration:none;font-family:'Playfair Display',serif;font-size:10px;letter-spacing:1px}
+.footerSeal{width:58px;height:58px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;margin:18px auto;color:var(--gold);font-family:'Great Vibes',cursive;font-size:23px}
+.dots{position:fixed;right:9px;top:50%;transform:translateY(-50%);z-index:50;display:flex;flex-direction:column;gap:6px}.dots i{width:5px;height:5px;border-radius:50%;background:#e8c57a55}.dots i:first-child{background:var(--gold)}
+.petals{position:fixed;top:-20px;z-index:40;color:#ead09b;pointer-events:none;animation:fall linear infinite}@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}@keyframes rise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}.content>*{animation:rise .8s ease both}
 </style>
 </head>
 <body>
-<div class="dotbar" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
-<main class="invite slides">
+<div class="dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<main class="invite">
 
-<section class="slide">
- <div class="content">
-  <div class="toran">❁ ❀ ❁ ❀ ❁</div>
-  <div class="diya">🪔</div>
-  <p class="kicker">A beautiful beginning</p>
-  <div class="script">The Date</div>
-  <div class="ornament">✦ ❀ ✦</div>
-  <p class="small">Scratch to reveal the date</p>
+<section class="page"><div class="content">
+  <div class="arch"><div class="top"></div><div class="inner"></div><div class="flame"></div><div class="diya">🪔</div></div>
+  <div class="tiny" style="margin-top:18px">A BEAUTIFUL BEGINNING</div>
+  <div class="script" style="font-size:39px;margin-top:7px">Welcome</div>
+  <div class="arrow">⌄</div>
+</div></section>
+
+<section class="page"><div class="content">
+  <div class="tiny">WELCOME TO THE ENGAGEMENT OF</div>
+  <div class="script" style="font-size:43px;margin-top:12px">Muralidharan<br>&amp;<br>Santhalakshmi</div>
+  <div class="orn">❧ ❀ ❧</div>
+  <p class="body">With the blessings of our elders,<br>we invite you to celebrate the beginning<br>of our beautiful journey together.</p>
+  <div class="hair"></div><div class="mini">13 · 06 · 2027 &nbsp; • &nbsp; COIMBATORE</div>
+</div></section>
+
+<section class="page"><div class="content">
+  <div class="script">The Date</div><div class="orn">❧ ❀ ❧</div>
+  <div class="scratch-note">✦ Scratch to reveal the date ✦</div>
   <div id="scratch">
-   <div class="reveal"><small>OUR ENGAGEMENT</small><div class="date">13 · 06 · 2027</div><small>SUNDAY · 6 PM</small></div>
-   <canvas id="scratchCanvas"></canvas>
+    <div class="box">13<small>DAY</small></div><div class="box">JUN<small>MONTH</small></div><div class="box">2027<small>YEAR</small></div>
+    <canvas id="scratchCanvas"></canvas>
   </div>
-  <p class="small">✦ Scratch gently with your finger ✦</p>
- </div>
- <div class="swipe">SWIPE UP ↑</div>
-</section>
+  <div class="details"><b>Sunday, at 6:00 PM</b><br>At RK Mahal, Coimbatore<br><a class="link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Engagement%20-%20Muralidharan%20%26%20Santhalakshmi&dates=20270613T183000/20270613T200000&details=Engagement%20ceremony&location=RK%20Mahal%2C%20Coimbatore" target="_blank">Add to calendar</a></div>
+</div></section>
 
-<section class="slide">
- <div class="content">
-  <div class="arch"><div class="glow"></div><div class="lamp">🪔</div></div>
-  <p class="kicker">शुभारम्भ</p>
-  <div class="script">Welcome</div>
-  <p class="ornament">❀</p>
-  <p class="small">With the blessings of our elders,<br>we invite you to the celebration of</p>
-  <div class="script" style="font-size:42px;margin-top:10px">Muralidharan &amp; Santhalakshmi</div>
-  <div class="ornament">✦</div>
-  <p class="small">Two hearts. One promise. A beautiful beginning.</p>
- </div>
-</section>
+<section class="page"><div class="content">
+  <div class="tiny">OUR STORY</div><div class="orn">❧ ❀ ❧</div>
+  <div class="quote">Two hearts, one beautiful journey</div>
+  <p class="story">We are two people who found a little more happiness, a little more laughter and a whole lot of love in each other. Now, surrounded by the people who mean the most to us, we are beginning our next chapter together.</p>
+  <div class="orn">✦</div>
+  <p class="story">Thank you for being part of our story and for making our celebration even more special.</p>
+</div></section>
 
-<section class="slide ram">
- <div class="content">
-  <p class="kicker">Inspired by an eternal love</p>
-  <div class="script">Ram &amp; Sita</div>
-  <div class="ornament">❀</div>
-  <p class="small">A love rooted in devotion, trust and togetherness —<br>a blessing for every new beginning.</p>
-  <div class="ornament">🪷</div>
-  <p class="small">May their timeless grace bless our journey.</p>
- </div>
-</section>
-
-<section class="slide">
- <div class="content">
-  <p class="kicker">The celebration begins</p>
-  <div class="script">Muralidharan</div><div class="amp">&amp;</div><div class="script">Santhalakshmi</div>
-  <div class="ornament">❀ ❖ ❀</div>
-  <p class="small">We joyfully invite you to witness<br>the beginning of our forever.</p>
-  <div class="card" style="margin-top:22px">
-   <p class="kicker">Engagement Ceremony</p>
-   <div class="date" style="margin-top:12px">13 June 2027</div>
-   <p class="small" style="margin-top:10px">Sunday · 6:00 PM – 8:00 PM</p>
+<section class="page"><div class="content">
+  <div class="tiny">US, SO FAR</div>
+  <div class="script" style="font-size:43px">A little love</div>
+  <div class="photoRow">
+    <div class="photo"><img src="./assets/ram-sita.jpg"></div>
+    <div class="photo" style="background:linear-gradient(145deg,#6d577f,#342347);display:flex;align-items:center;justify-content:center"><span class="script" style="font-size:32px">Together</span></div>
+    <div class="photo"><img src="./assets/ram-sita.jpg"></div>
   </div>
- </div>
-</section>
+  <p class="mini">A promise to laugh, grow and walk through every season together.</p>
+</div></section>
 
-<section class="slide">
- <div class="content">
-  <div class="card">
-   <p class="kicker">The countdown begins</p>
-   <div class="script" style="font-size:44px;margin:10px 0">Until Forever</div>
-   <div class="time">
-    <div><b id="days">000</b><span>DAYS</span></div>
-    <div><b id="hours">00</b><span>HOURS</span></div>
-    <div><b id="minutes">00</b><span>MINUTES</span></div>
-    <div><b id="seconds">00</b><span>SECONDS</span></div>
-   </div>
-   <div class="ornament">✦ ❀ ✦</div>
-   <p class="small">We cannot wait to celebrate this beautiful moment with you.</p>
-  </div>
- </div>
-</section>
-
-<section class="slide">
- <div class="content">
-  <p class="kicker">Our families</p>
-  <div class="script">With Blessings</div>
-  <div class="ornament">❀</div>
-  <div class="family-list">
-   <p><b>WITH THE BLESSINGS OF</b></p>
-   <p>Our parents, grandparents,<br>family and dear friends</p>
-   <div class="ornament">✦</div>
-   <p><b>YOUR PRESENCE</b></p>
-   <p>is the most precious gift<br>we could receive.</p>
-  </div>
-  <div class="toran">❁ ❀ ❁</div>
- </div>
-</section>
-
-<section class="slide">
- <div class="content">
-  <div class="arch"><div class="glow"></div><div class="lamp">🪔</div></div>
-  <p class="kicker">The venue</p>
+<section class="page"><div class="content">
+  <div class="tiny">WHERE WE CELEBRATE</div>
   <div class="script">RK Mahal</div>
-  <div class="ornament">❀</div>
-  <p class="small">Bharathi Nagar,<br>Kempatty Colony, Town Hall,<br>Coimbatore, Tamil Nadu – 641001</p>
+  <div class="orn">❧ ❀ ❧</div>
+  <div class="venueImg"></div>
+  <p class="body">Bharathi Nagar,<br>Kempatty Colony, Town Hall,<br>Coimbatore, Tamil Nadu – 641001</p>
   <a class="btn" target="_blank" href="https://www.google.com/maps/search/?api=1&query=RK+Mahal+Bharathi+Nagar+Kempatty+Colony+Town+Hall+Coimbatore+Tamil+Nadu+641001">GET DIRECTIONS ↗</a>
- </div>
-</section>
+</div></section>
 
-<section class="slide">
- <div class="content">
-  <p class="kicker">With love &amp; gratitude</p>
-  <div class="script">See You There</div>
-  <div class="ornament">✦ ❀ ✦</div>
-  <div class="names">Muralidharan</div><div class="amp">&amp;</div><div class="names">Santhalakshmi</div>
-  <div class="diya">🪔 ❀ 🪔</div>
-  <p class="small">13 · 06 · 2027</p>
-  <p class="title" style="margin-top:22px">WE CAN'T WAIT TO CELEBRATE WITH YOU!</p>
-  <a class="btn" href="https://wa.me/?text=Join%20us%20for%20the%20engagement%20of%20Muralidharan%20%26%20Santhalakshmi%20on%2013%20June%202027%20at%206%20PM%20at%20RK%20Mahal%2C%20Coimbatore." target="_blank">SEND ON WHATSAPP</a>
- </div>
-</section>
+<section class="page"><div class="content">
+  <div class="tiny">THE CELEBRATION BEGINS</div>
+  <div class="script" style="font-size:46px">Our Events</div><div class="orn">❧ ❀ ❧</div>
+  <div class="event"><div class="icon">◈</div><div><b>Engagement</b><p>Sunday, 13 June 2027 · 6:00 PM</p></div></div>
+  <div class="event"><div class="icon">✦</div><div><b>Welcome &amp; Blessings</b><p>Join us as our families come together.</p></div></div>
+  <div class="event"><div class="icon">❀</div><div><b>Celebration</b><p>Traditional festivities, laughter and lots of love.</p></div></div>
+  <div class="orn">✦</div>
+  <div class="tiny">DRESS CODE</div><div class="swatches"><i class="swatch s1"></i><i class="swatch s2"></i><i class="swatch s3"></i><i class="swatch s4"></i></div>
+</div></section>
+
+<section class="page"><div class="content">
+  <div class="tiny">OUR FAMILIES</div><div class="script">With Blessings</div><div class="orn">❧ ❀ ❧</div>
+  <p class="body">Both families said yes —<br>over one plate of mithai.</p>
+  <div class="quote" style="font-size:36px">We, so far</div>
+  <p class="body">With the blessings of our elders,<br>we invite you to the celebration.</p>
+  <div class="hair"></div><div class="mini">WITH THE BLESSINGS OF OUR PARENTS, GRANDPARENTS &amp; FAMILY</div>
+  <div class="footerSeal">M &amp; S</div>
+</div></section>
+
+<section class="page"><div class="content">
+  <div class="tiny">A LITTLE NOTE</div><div class="script">See You There</div>
+  <div class="orn">❧ ❀ ❧</div>
+  <p class="body">Your presence is the most precious gift we could receive. We cannot wait to celebrate this beautiful moment with you.</p>
+  <div class="heroRam"><img src="./assets/ram-sita.jpg"></div>
+  <p class="mini">With love, Muralidharan &amp; Santhalakshmi</p>
+  <a class="whatsapp" target="_blank" href="https://wa.me/?text=Join%20us%20for%20the%20engagement%20of%20Muralidharan%20%26%20Santhalakshmi%20on%2013%20June%202027%20at%206%20PM%20at%20RK%20Mahal%2C%20Coimbatore.">SEND ON WHATSAPP</a>
+</div></section>
+
+<section class="page"><div class="content">
+  <div class="tiny">UNTIL FOREVER</div><div class="script" style="font-size:47px">The Countdown</div><div class="orn">❧ ❀ ❧</div>
+  <div class="card">
+    <div style="font-size:33px;color:var(--gold2)" id="days">000</div><div class="mini">DAYS</div>
+    <div style="font-size:33px;color:var(--gold2)" id="hours">00</div><div class="mini">HOURS</div>
+    <div style="font-size:33px;color:var(--gold2)" id="minutes">00</div><div class="mini">MINUTES</div>
+    <div style="font-size:33px;color:var(--gold2)" id="seconds">00</div><div class="mini">SECONDS</div>
+  </div>
+  <div class="orn">✦ ❀ ✦</div><div class="script" style="font-size:38px">Muralidharan &amp; Santhalakshmi</div>
+  <div class="mini" style="margin-top:15px">13 · 06 · 2027</div>
+</div></section>
+
 </main>
-
 <script>
 const target=new Date("2027-06-13T18:00:00+05:30").getTime();
-function pad(n){return String(Math.max(0,n)).padStart(2,"0")}
-function tick(){
- let d=Math.max(0,target-Date.now());
- document.getElementById("days").textContent=Math.floor(d/86400000);
- document.getElementById("hours").textContent=pad(Math.floor(d%86400000/3600000));
- document.getElementById("minutes").textContent=pad(Math.floor(d%3600000/60000));
- document.getElementById("seconds").textContent=pad(Math.floor(d%60000/1000));
-}
+const pad=n=>String(Math.max(0,n)).padStart(2,"0");
+function tick(){let x=Math.max(0,target-Date.now());days.textContent=Math.floor(x/86400000);hours.textContent=pad(Math.floor(x%86400000/3600000));minutes.textContent=pad(Math.floor(x%3600000/60000));seconds.textContent=pad(Math.floor(x%60000/1000))}
 tick();setInterval(tick,1000);
-
-// Scratch-to-reveal date
-const canvas=document.getElementById("scratchCanvas"),ctx=canvas.getContext("2d");
-function sizeScratch(){
- const r=canvas.getBoundingClientRect(),d=devicePixelRatio||1;
- canvas.width=r.width*d;canvas.height=r.height*d;ctx.scale(d,d);
- ctx.fillStyle="#6f3443";ctx.fillRect(0,0,r.width,r.height);
- ctx.fillStyle="#d9b56c";ctx.font="600 12px Cinzel,serif";ctx.textAlign="center";
- ctx.fillText("✦ SCRATCH TO REVEAL ✦",r.width/2,r.height/2+4);
-}
-sizeScratch();addEventListener("resize",sizeScratch);
-let scratching=false;
-function scratch(e){
- const r=canvas.getBoundingClientRect(),p=e.touches?e.touches[0]:e;
- const x=p.clientX-r.left,y=p.clientY-r.top;
- ctx.globalCompositeOperation="destination-out";ctx.beginPath();ctx.arc(x,y,18,0,Math.PI*2);ctx.fill();
-}
-canvas.addEventListener("pointerdown",e=>{scratching=true;scratch(e)});
-canvas.addEventListener("pointermove",e=>{if(scratching)scratch(e)});
-addEventListener("pointerup",()=>scratching=false);
-
-// Falling flowers, kept subtle like the reference
-for(let i=0;i<12;i++){
- const p=document.createElement("div");p.className="petals";p.textContent=["✿","❀","✦"][i%3];
- p.style.left=Math.random()*100+"vw";p.style.animationDuration=(9+Math.random()*8)+"s";
- p.style.animationDelay=(-Math.random()*12)+"s";p.style.fontSize=(10+Math.random()*9)+"px";
- document.body.appendChild(p);
-}
+const c=document.getElementById("scratchCanvas"),ctx=c.getContext("2d");
+function resize(){let r=c.getBoundingClientRect(),d=devicePixelRatio||1;c.width=r.width*d;c.height=r.height*d;ctx.setTransform(d,0,0,d,0,0);ctx.fillStyle="#705d8d";ctx.fillRect(0,0,r.width,r.height);ctx.fillStyle="#f4e2b7";ctx.font="11px Playfair Display";ctx.textAlign="center";ctx.fillText("✦ SCRATCH TO REVEAL ✦",r.width/2,r.height/2+4)}
+resize();addEventListener("resize",resize);let down=false;
+function erase(e){let r=c.getBoundingClientRect(),p=e.touches?e.touches[0]:e,x=p.clientX-r.left,y=p.clientY-r.top;ctx.globalCompositeOperation="destination-out";ctx.beginPath();ctx.arc(x,y,22,0,Math.PI*2);ctx.fill()}
+c.addEventListener("pointerdown",e=>{down=true;erase(e)});c.addEventListener("pointermove",e=>{if(down)erase(e)});addEventListener("pointerup",()=>down=false);
+for(let i=0;i<10;i++){let p=document.createElement("span");p.className="petals";p.textContent=i%2?"✦":"❀";p.style.left=Math.random()*100+"vw";p.style.animationDuration=(8+Math.random()*8)+"s";p.style.animationDelay=(-Math.random()*10)+"s";p.style.fontSize=(8+Math.random()*8)+"px";document.body.appendChild(p)}
 </script>
 </body>
 </html>
