@@ -86,6 +86,53 @@ h2 {
   line-height:1.5;
 }
 
+.image-level{
+  width:100%;
+  max-width:760px;
+  margin:8px auto 0;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  position:relative;
+  z-index:2;
+}
+.image-level h2{
+  width:100%;
+  margin:10px 0;
+  line-height:1.2;
+}
+.image-level .divider{
+  margin:4px 0 8px;
+}
+.image-level .names{
+  width:100%;
+  line-height:1.15;
+  white-space:nowrap;
+}
+@media(max-width:600px){
+  #couple .fade{padding-left:12px;padding-right:12px;}
+  .image-level{
+    width:100%;
+    margin-top:6px;
+    gap:0;
+  }
+  .image-level h2{
+    font-size:clamp(20px,6vw,28px);
+    margin:7px 0;
+  }
+  .image-level .divider{
+    font-size:24px;
+    margin:2px 0 4px;
+  }
+  .image-level .names{
+    font-size:clamp(36px,9.5vw,48px);
+    line-height:1.08;
+    white-space:nowrap;
+  }
+}
+
 .card {
   border:1px solid #c79a50;
   padding:35px 25px;
@@ -254,12 +301,14 @@ footer{color:#dfc58f}
 <section id="couple">
   <div class="fade">
     <p class="subtitle" style="font-size:18px">Inspired by a Love That Transcends Time - Ram &amp; Sita.</p><div class="lotus">❀</div><p class="blessing">“A love that grows stronger with every passing year is a love meant to last forever.”</p><p class="details">“The most beautiful journeys are those walked together, hand in hand, with love, trust and understanding.”</p>
-    <h2>THE CELEBRATION OF LOVE</h2>
-    <div class="divider">❀</div>
-    <div class="names">Muralidharan K</div>
-    <h2>&</h2>
-    <div class="names">Santhalakshmi J</div>
-    <div class="divider">❀</div>
+    <div class="image-level">
+      <h2>THE CELEBRATION OF LOVE</h2>
+      <div class="divider">❀</div>
+      <div class="names">Muralidharan K</div>
+      <h2>&</h2>
+      <div class="names">Santhalakshmi J</div>
+      <div class="divider">❀</div>
+    </div>
     <p class="details">
       Two families, two hearts and one beautiful journey.<br>
       We invite you to celebrate the beginning of our forever.
